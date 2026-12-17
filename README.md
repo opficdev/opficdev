@@ -1,83 +1,100 @@
+### 👋 Junior Product Builder (Mobile, Desktop App)
+
+- AI를 개발 과정에 적극 활용하며 작업 범위와 검증 기준을 직접 정하고 결과를 확인합니다.
+- 앱의 성능뿐 아니라 CI 실행 시간과 AI 토큰 사용량까지 살피며 개발 과정의 낭비를 줄입니다.
+- 직접 겪거나 사용자가 겪는 불편을 동료와 함께 살펴보고 문제 해결로 이어갑니다.
+
 ### ✉️ Contact
 <span><img src="https://img.shields.io/badge/-opficdev@gmail.com-D14836?style=flat&logo=gmail&logoColor=white" /></span>
 
 ### 💪 Skills
 
-#### Platforms & Languages
+#### iOS
 
-<span><img src="https://img.shields.io/badge/Native%20iOS-000000?style=flat&logo=apple&logoColor=white" /></span>
-<span><img src="https://img.shields.io/badge/React%20Native-20232A?style=flat&logo=react&logoColor=61DAFB" /></span>
-<span><img src="https://img.shields.io/badge/Swift-FA7343?style=flat&logo=swift&logoColor=white" /></span>
+<span><img src="https://img.shields.io/badge/Swift-F05138?style=flat&logo=swift&logoColor=white" /></span>
+<span><img src="https://img.shields.io/badge/SwiftUI-2080F8?style=flat&logo=swift&logoColor=white" /></span>
+<span><img src="https://img.shields.io/badge/UIKit-0094F0?style=flat&logo=apple&logoColor=white" /></span>
+<span><img src="./images/TCA/badge.svg" alt="TCA badge" /></span>
+<span><img src="./images/ReactorKit/badge.svg" alt="ReactorKit badge" /></span>
+<span><img src="https://img.shields.io/badge/Combine-000000?style=flat&logo=apple&logoColor=white" /></span>
+<span><img src="https://img.shields.io/badge/Swift%20Concurrency-F05138?style=flat&logo=swift&logoColor=white" /></span>
+
+#### React Native
+
 <span><img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" /></span>
+<span><img src="https://img.shields.io/badge/React%20Native%20(Brownfield,%20New%20Architecture)-20232A?style=flat&logo=react&logoColor=61DAFB" /></span>
+<span><img src="https://img.shields.io/badge/TurboModule-20232A?style=flat&logo=react&logoColor=61DAFB" /></span>
+<span><img src="https://img.shields.io/badge/Redux%20Toolkit-764ABC?style=flat&logo=redux&logoColor=white" /></span>
+<span><img src="https://img.shields.io/badge/FlashList-7AB55C?style=flat&logo=shopify&logoColor=white" /></span>
 
-#### Tools
+#### Desktop
 
-<span><img src="./images/Orca/badge.svg" alt="Orca badge" /></span>
+<span><img src="https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white" /></span>
+<span><img src="https://img.shields.io/badge/GPUI-000000?style=flat&logo=zedindustries&logoColor=white" /></span>
+
+#### Cloud Platform
+
+<span><img src="https://img.shields.io/badge/Firebase-DD2C00?style=flat&logo=firebase&logoColor=white" /></span>
+
+#### Tooling
+
 <span><img src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat&logo=claude&logoColor=white" /></span>
-<span><img src="./images/Codex/badge.svg" alt="Codex badge" /></span>
-<span><img src="https://img.shields.io/badge/Xcode-1575F9?style=flat&logo=xcode&logoColor=white" /></span>
-<span><img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=white" /></span>
-<span><img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" /></span>
-<span><img src="https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white" /></span>
+<span><img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white" /></span>
+<span><img src="https://img.shields.io/badge/Fastlane-00F200?style=flat&logo=fastlane&logoColor=white" /></span>
 
-### 🌱 Open Source
+### 🌱 Contribution
 
-#### TCA
+| Project | Contribution | PRs |
+| --- | --- | --- |
+| The Composable Architecture | 문서 구조를 따라 읽으며 찾은 오래된 API 참조와 동작하지 않는 예제 코드 수정 | [![Authored PRs](https://img.shields.io/badge/Authored%20PRs-181717?style=flat&logo=github&logoColor=white)](https://github.com/pointfreeco/swift-composable-architecture/issues?q=is%3Apr%20author%3Aopficdev) |
+| gpui-kit | Tooltip이 바뀔 때의 이동 애니메이션만 끌 수 있는 옵션 추가 | [![Authored PRs](https://img.shields.io/badge/Authored%20PRs-181717?style=flat&logo=github&logoColor=white)](https://github.com/longbridge/gpui-kit/issues?q=is%3Apr%20author%3Aopficdev) |
 
-| Project | Contribution |
-| --- | --- |
-| swift-composable-architecture | [![Authored PRs](https://img.shields.io/badge/Authored%20PRs-181717?style=flat&logo=github&logoColor=white)](https://github.com/pointfreeco/swift-composable-architecture/issues?q=is%3Apr%20author%3Aopficdev) |
-
-### 📱 App
+### 🚀 Project
 
 <table border="1">
   <tr>
-    <th align="center" width="120">App</th>
+    <th align="center" width="120">Project</th>
     <th align="center" width="240">Description</th>
     <th align="center" width="160">Link</th>
     <th align="center" width="100">Status</th>
   </tr>
   <tr>
     <td align="center" style="vertical-align: middle;">
-    <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="./images/SnapPlan/dark_logo.png" width="60">
-        <source media="(prefers-color-scheme: light)" srcset="./images/SnapPlan/light_logo.png" width="60">
-        <img src="./images/SnapPlan/light_logo.png" width="60">
-    </picture>
-    <br />
-    SnapPlan
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./images/tern/dark.svg" width="60">
+        <source media="(prefers-color-scheme: light)" srcset="./images/tern/light.svg" width="60">
+        <img src="./images/tern/light.svg" width="60">
+      </picture>
+      <br />
+      tern
     </td>
     <td align="center">
-      사진, 위치, 음성 메모를 일정에 추가하는 캘린더 앱
+      프로젝트별로 에이전트에 작업을 맡기고 진행 상황을 관리하며 산출물을 검토할 수 있는 데스크탑 IDE
     </td>
     <td align="center">
-      <a href="https://github.com/opficdev/SwiftUI_SnapPlan">
+      <a href="https://github.com/terndotdev/tern">
         <img src="https://img.shields.io/badge/Repository-181717?style=flat&logo=github&logoColor=white" />
       </a>
     </td>
     <td align="center">
-      Closed<br>
+      In Development
     </td>
   </tr>
   <tr>
     <td align="center" style="vertical-align: middle;">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="./images/MirroringBooth/dark.png" width="60">
-        <source media="(prefers-color-scheme: light)" srcset="./images/MirroringBooth/light.png" width="60">
-        <img src="./images/SnapPlan/light_logo.png" width="60">
-      </picture>
+      <img src="./images/Plyst/icon.png" width="60">
       <br />
-      MirroringBooth
+      Plyst
     </td>
     <td align="center">
-      여러 Apple 기기를 연결해 촬영 화면을 실시간으로 확인하는 포토부스 앱
+      복사한 내용을 잃지 않고 모아 정리하고 다시 찾아 쓰는 클립보드 앱
     </td>
     <td align="center">
-        <a href="https://github.com/boostcampwm2025/iOS03-dolAwang">
+      <a href="https://github.com/opficdev/Plyst_RN">
         <img src="https://img.shields.io/badge/Repository-181717?style=flat&logo=github&logoColor=white" />
-        </a>
-        <br />
-        <a href="https://apps.apple.com/kr/app/%EB%AF%B8%EB%9F%AC%EB%A7%81%EB%B6%80%EC%8A%A4/id6758043558">
+      </a>
+      <br />
+      <a href="https://apps.apple.com/us/app/plyst/id6818818750">
         <img src="https://img.shields.io/badge/App%20Store-0D96F6?style=flat&logo=appstore&logoColor=white" />
       </a>
     </td>
@@ -92,137 +109,19 @@
       DevLog
     </td>
     <td align="center">
-      개발 기록, Todo, 저장 링크를 한 곳에서 관리하는 앱
+      개발 목표와 Todo를 정리하고 기록을 버전으로 남겨 되돌아보는 개발 일지 앱
     </td>
-     <td align="center">
+    <td align="center">
       <a href="https://github.com/opficdev/SwiftUI_DevLog">
         <img src="https://img.shields.io/badge/Repository-181717?style=flat&logo=github&logoColor=white" />
       </a>
       <br />
       <a href="https://apps.apple.com/us/app/devlog/id6760288611">
-      <img src="https://img.shields.io/badge/App%20Store-0D96F6?style=flat&logo=appstore&logoColor=white" />
-      </a>
-    </td>
-    <td align="center">
-      Opened
-    </td>
-  </tr>
-  <tr>
-    <td align="center" style="vertical-align: middle;">
-      <img src="./images/Plyst/icon.png" width="60">
-      <br />
-      Plyst
-    </td>
-    <td align="center">
-      복사한 텍스트와 이미지를 모아 정리하고 다시 찾아 쓰는 클립보드 앱
-    </td>
-    <td align="center">
-      <a href="https://github.com/opficdev/Plyst">
-        <img src="https://img.shields.io/badge/UIKit-181717?style=flat&logo=github&logoColor=white" />
-      </a>
-      <a href="https://github.com/opficdev/Plyst_RN">
-        <img src="https://img.shields.io/badge/React%20Native-181717?style=flat&logo=github&logoColor=white" />
-      </a>
-      <br />
-      <a href="https://apps.apple.com/us/app/plyst/id6818818750">
         <img src="https://img.shields.io/badge/App%20Store-0D96F6?style=flat&logo=appstore&logoColor=white" />
       </a>
     </td>
     <td align="center">
       Opened
-    </td>
-  </tr>
-</table>
-
-### 📚 Library
-
-<table border="1">
-  <tr>
-    <th align="center" width="220">Name</th>
-    <th align="center" width="160">Category</th>
-    <th align="center" width="200">Link</th>
-    <th align="center" width="200">Status</th>
-  </tr>
-  <tr>
-    <td align="center" style="vertical-align: middle;">
-      Nexa
-    </td>
-    <td align="center">
-      Network
-    </td>
-    <td align="center">
-      <a href="https://github.com/opficdev/Nexa">
-        <img src="https://img.shields.io/badge/Repository-181717?style=flat&logo=github&logoColor=white" />
-      </a>
-    </td>
-    <td align="center">
-      <img src="https://img.shields.io/badge/Available%20via%20SPM-FA7343?style=flat&logo=swift&logoColor=white" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center" style="vertical-align: middle;">
-      Cradle
-    </td>
-    <td align="center">
-      Dependency Injection
-    </td>
-    <td align="center">
-      <a href="https://github.com/opficdev/Cradle">
-        <img src="https://img.shields.io/badge/Repository-181717?style=flat&logo=github&logoColor=white" />
-      </a>
-    </td>
-    <td align="center">
-      <img src="https://img.shields.io/badge/Available%20via%20SPM-FA7343?style=flat&logo=swift&logoColor=white" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center" style="vertical-align: middle;">
-      UIComposable
-    </td>
-    <td align="center">
-      UIKit to SwiftUI Bridge
-    </td>
-    <td align="center">
-      <a href="https://github.com/opficdev/UIComposable">
-        <img src="https://img.shields.io/badge/Repository-181717?style=flat&logo=github&logoColor=white" />
-      </a>
-    </td>
-    <td align="center">
-      <img src="https://img.shields.io/badge/Available%20via%20SPM-FA7343?style=flat&logo=swift&logoColor=white" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center" style="vertical-align: middle;">
-      swift-stored-property-init
-    </td>
-    <td align="center">
-      Macro
-    </td>
-    <td align="center">
-      <a href="https://github.com/TheSwiftLab/swift-stored-property-init">
-        <img src="https://img.shields.io/badge/Repository-181717?style=flat&logo=github&logoColor=white" />
-      </a>
-    </td>
-    <td align="center">
-      <img src="https://img.shields.io/badge/In%20Development-0969DA?style=flat&logo=swift&logoColor=white" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center" style="vertical-align: middle;">
-      react-native-velo
-    </td>
-    <td align="center">
-      Native Event Stream
-    </td>
-    <td align="center">
-      <a href="https://github.com/opficdev/react-native-velo">
-        <img src="https://img.shields.io/badge/Repository-181717?style=flat&logo=github&logoColor=white" />
-      </a>
-    </td>
-    <td align="center">
-      <a href="https://github.com/opficdev/react-native-velo/releases">
-        <img src="https://img.shields.io/badge/Available%20via%20GitHub%20Releases-181717?style=flat&logo=github&logoColor=white" />
-      </a>
     </td>
   </tr>
 </table>
