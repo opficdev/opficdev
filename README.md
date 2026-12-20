@@ -1,8 +1,8 @@
 ### 👋 Junior Product Builder (Mobile, Desktop App)
 
-- AI를 개발 과정에 적극 활용하며 작업 범위와 검증 기준을 직접 정하고 결과를 확인합니다.
-- 앱의 성능뿐 아니라 CI 실행 시간과 AI 토큰 사용량까지 살피며 개발 과정의 낭비를 줄입니다.
 - 직접 겪거나 사용자가 겪는 불편을 동료와 함께 살펴보고 문제 해결로 이어갑니다.
+- AI를 개발 과정에 적극 활용하며 기술 스택과 작업 범위와 검증 기준을 직접 정하고 결과를 확인합니다.
+- 앱 성능을 개선하고 빌드 검증부터 배포와 출시 후 오류 대응까지 반복되는 작업을 자동화합니다.
 
 ### ✉️ Contact
 <span><img src="https://img.shields.io/badge/-opficdev@gmail.com-D14836?style=flat&logo=gmail&logoColor=white" /></span>
