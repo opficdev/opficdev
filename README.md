@@ -75,9 +75,13 @@
       <a href="https://github.com/terndotdev/tern">
         <img src="https://img.shields.io/badge/Repository-181717?style=flat&logo=github&logoColor=white" />
       </a>
+      <br />
+      <a href="https://github.com/terndotdev/tern/releases/latest">
+        <img src="https://img.shields.io/badge/Download-181717?style=flat&logo=github&logoColor=white" />
+      </a>
     </td>
     <td align="center">
-      In Development
+      Opened
     </td>
   </tr>
   <tr>
