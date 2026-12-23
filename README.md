@@ -5,7 +5,7 @@
 - 앱 성능을 개선하고 빌드 검증부터 배포와 출시 후 오류 대응까지 반복되는 작업을 자동화합니다.
 
 ### ✉️ Contact
-<span><img src="https://img.shields.io/badge/-opficdev@gmail.com-D14836?style=flat&logo=gmail&logoColor=white" /></span>
+<span><img src="https://img.shields.io/badge/-opficdev@gmail.com-EA4335?style=flat&logo=gmail&logoColor=white" /></span>
 
 ### 💪 Skills
 
@@ -30,7 +30,7 @@
 #### Desktop
 
 <span><img src="https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white" /></span>
-<span><img src="https://img.shields.io/badge/GPUI-000000?style=flat&logo=zedindustries&logoColor=white" /></span>
+<span><img src="https://img.shields.io/badge/GPUI-084CCF?style=flat&logo=zedindustries&logoColor=white" /></span>
 
 #### Cloud Platform
 
