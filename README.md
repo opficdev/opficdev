@@ -34,7 +34,7 @@
 
 #### Cloud Platform
 
-<span><img src="https://img.shields.io/badge/Firebase-DD2C00?style=flat&logo=firebase&logoColor=white" /></span>
+<span><img src="https://img.shields.io/badge/Firebase-FF9100?style=flat&logo=firebase&logoColor=white" /></span>
 
 #### Tooling
 
