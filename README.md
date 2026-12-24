@@ -32,15 +32,11 @@
 <span><img src="https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white" /></span>
 <span><img src="https://img.shields.io/badge/GPUI-084CCF?style=flat&logo=zedindustries&logoColor=white" /></span>
 
-#### Cloud Platform
+#### Backend & DB
 
+<span><img src="https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white" /></span>
 <span><img src="https://img.shields.io/badge/Firebase-FF9100?style=flat&logo=firebase&logoColor=white" /></span>
-
-#### Tooling
-
-<span><img src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat&logo=claude&logoColor=white" /></span>
-<span><img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white" /></span>
-<span><img src="https://img.shields.io/badge/Fastlane-00F200?style=flat&logo=fastlane&logoColor=white" /></span>
+<span><img src="https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white" /></span>
 
 ### 🌱 Contribution
 
